@@ -1,0 +1,26 @@
+{
+  "partition": "test",
+  "clips": 834,
+  "checkpoint_epoch": 43,
+  "metrics": {
+    "loss": 0.33797267729715763,
+    "loss_velocity": 0.016967244637790594,
+    "loss_acceleration": 0.15182075762955977,
+    "loss_integrated_position": 0.0381612605053755,
+    "loss_direct_consistency": 0.029261023534949852,
+    "loss_interval_acceleration": 0.2137993354019787,
+    "loss_velocity_ce": 2.7053368083007046,
+    "loss_position_ce": 2.1577625557673064,
+    "loss_summary": 0.0241421301467805,
+    "vx_mae_mps": 1.465738377446751,
+    "vy_mae_mps": 1.4118351598294805,
+    "ax_mae_mps2": 0.8127338888494374,
+    "ay_mae_mps2": 0.8290959189264037,
+    "speed_mae_kmh": 5.188335493600054,
+    "integrated_ade_m": 7.8776545411677095,
+    "direct_ade_m": 5.128109232127238,
+    "fde_m": 13.354979503426335,
+    "average_speed_error_kmh": 3.277045941969706,
+    "average_acceleration_error_mps2": 0.3094595666174672
+  }
+}

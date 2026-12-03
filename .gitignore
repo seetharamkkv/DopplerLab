@@ -1,4 +1,4 @@
-# Python
+# Python & virtual environments
 __pycache__/
 *.py[cod]
 *$py.class
@@ -8,26 +8,34 @@ dist/
 build/
 .venv/
 venv/
-.env/
+env/
+**/.venv/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
 
-# OS / editor
+# OS, editor & temporary files
 .DS_Store
 **/.DS_Store
 Thumbs.db
 ~$*
 *.swp
 *.swo
+.idea/
+.vscode/
+*.tmp
+*.temp
+*.bak
 
-# Local environments and secrets
+# Local environments, secrets & private drafts
 .env
 .env.*
 !.env.example
+ref_docs/
+**/ref_docs/
 
-# Data (never commit recordings or raw corpora)
+# Raw datasets, audio, video & archives
 data/
 **/data/
 *.wav
@@ -39,7 +47,7 @@ data/
 *.zip
 *.zip.*
 
-# Model weights (keep JSON sidecars; weights stay local)
+# Model weights & serialized checkpoints (keep JSON/CSV/MD/PNG/PDF results)
 *.pt
 *.pth
 *.ckpt
@@ -48,65 +56,17 @@ data/
 *.joblib
 *.pkl
 
-# Run artifacts
-experiments/
-outputs/
-**/outputs/
+# Heavy caches, raw training logs, patch backups & per-clip audit dumps
+**/feature_cache/
+**/research_feature_cache/
 *.log
 *.msgpack
-setup_cache/
+**/drift_ablation_logs/
+**/research_patch_backups/
+**/runs/ablations/*/predictions/
 
-# Allow tracked eval outputs for IDMT (metrics only; no weights)
-!IDMT_experiments/outputs/
-!IDMT_experiments/outputs/**
-
-# Position / CTC replication records (metrics, reports, plots; not weights or caches)
-!position_ctc/outputs/
-!position_ctc/outputs/**
-position_ctc/outputs/**/cache/
-position_ctc/outputs/**/feature_cache/
-position_ctc/outputs/**/*.pt
-position_ctc/outputs/**/*.npy
-position_ctc/outputs/**/*.npz
-position_ctc/outputs/**/*.pkl
-position_ctc/outputs/**/records.json
-position_ctc/outputs/**/*.jsonl
-!position_ctc/outputs/**/history.jsonl
-position_ctc/outputs/**/test/*.png
-position_ctc/outputs/**/validation/*.png
-position_ctc/outputs/**/.DS_Store
-!ctc_exp/outputs/
-!ctc_exp/outputs/**
-ctc_exp/outputs/**/*.pt
-ctc_exp/outputs/**/*.log
-!traj_reconstruction/outputs/
-!traj_reconstruction/outputs/**
-traj_reconstruction/outputs/**/*.pt
-traj_reconstruction/outputs/**/*.wav
-traj_reconstruction/outputs/draw_eval_jobs/
-traj_reconstruction/outputs/leakage/wav_only_staging/
-
-# Local docs and drafts (keep README.md and experiment reports)
-ref_docs/
-**/ref_docs/
-*.pdf
-*.PDF
-*.txt
-*.md
-!README.md
-!**/README.md
-!dataset_paths.example.json
-!position_ctc/ABLATIONS.md
-!position_ctc/history.md
-!ctc_exp/PLAN.md
-!position_ctc/outputs/**/*.md
-!ctc_exp/outputs/**/*.md
-!IDMT_experiments/outputs/**/*.md
-!traj_reconstruction/outputs/**/*.md
-
-# Local-only / heavy tracks
-diffusion_model/
-length_estimation/src/vocoder/
-engine_acoustics/dataset/
-IDMT_experiments/IDMT_Traffic/
-speed_estimation/vs13/
+# Ad-hoc local prediction scratch outputs
+probabilities*.npz
+*.revisions.jsonl
+motion_predictions*.png
+graphs/

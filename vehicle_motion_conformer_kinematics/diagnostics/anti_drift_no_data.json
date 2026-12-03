@@ -1,0 +1,69 @@
+{
+  "python": "3.12.13 (main, Aug  8 2026, 21:04:04) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "executable": "/Users/seetharamkkv/Desktop/Seetharam/CMU/projects/doppler/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.15.0",
+    "nemo_toolkit": "3.0.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torchaudio": "missing",
+    "lightning": "2.4.0",
+    "transformers": "5.23.0"
+  },
+  "device": "cpu",
+  "stages": {
+    "analytical": {
+      "status": "passed",
+      "checks": [
+        "analytical position, velocity, acceleration",
+        "right-hand acceleration at internal knots",
+        "left-hand acceleration at clip end"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 1.273142624879256
+    },
+    "loss": {
+      "status": "passed",
+      "checks": [
+        "linear-velocity integration",
+        "axis and scalar units",
+        "one bad frame raises the velocity and interval losses",
+        "finite velocity gradients"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 3.3286367091350257
+    },
+    "dataset": {
+      "status": "skipped",
+      "reason": "Supply --data to check the generated dataset.",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 1.1678657499141991
+    },
+    "nemo": {
+      "status": "passed",
+      "loss": 4.89397668838501,
+      "checks": [
+        "real NeMo forward and backward",
+        "causality",
+        "streaming/cache equivalence",
+        "gradients on every trainable parameter",
+        "optimizer step",
+        "checkpoint round trip",
+        "legacy encoder/bin-head transfer"
+      ],
+      "transfer_tensors": 84,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "/Users/seetharamkkv/.matplotlib is not a writable directory\nMatplotlib created a temporary cache directory at /var/folders/9f/dycysxfn5yv93r_pl31t47xw0000gn/T/matplotlib-4jtk7_jy because there was an issue with the default path (/Users/seetharamkkv/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.\n\nFontconfig error: No writable cache directories\n\t/opt/homebrew/var/cache/fontconfig\n\t/Users/seetharamkkv/.cache/fontconfig\n\t/Users/seetharamkkv/.fontconfig\nMatplotlib is building the font cache; this may take a moment.\nOneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.\nNo exporters were provided. This means that no telemetry data will be collected.\n",
+      "seconds": 61.605345375137404
+    }
+  },
+  "passed": true
+}

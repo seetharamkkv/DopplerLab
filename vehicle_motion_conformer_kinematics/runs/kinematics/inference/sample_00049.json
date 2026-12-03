@@ -1,0 +1,25 @@
+{
+  "mean_speed_mps": 12.189812660217285,
+  "average_velocity_vector_mps": [
+    -12.099872589111328,
+    1.4691622257232666
+  ],
+  "average_tangential_acceleration_mps2": 0.6222488284111023,
+  "mean_acceleration_magnitude_mps2": 0.6372391581535339,
+  "average_acceleration_vector_mps2": [
+    -0.6219645142555237,
+    0.049462009221315384
+  ],
+  "average_velocity_kmh": 43.88332557678223,
+  "acceleration_mps2": 0.6222488284111023,
+  "definitions": {
+    "average_velocity_kmh": "time-average speed magnitude",
+    "acceleration_mps2": "signed net speed change divided by elapsed profile time"
+  },
+  "profile_interval_s": [
+    0.0,
+    9.984580498866213
+  ],
+  "frame_interval_s": 0.023219954648526078,
+  "acoustic_lookahead_s": 0.046439909297052155
+}

@@ -1,0 +1,44 @@
+# Python environments and caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor, OS & temporary files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+
+# Local datasets & archives
+data/
+*.wav
+*.zip
+*.zip.*
+
+# Model weights & heavy run caches/logs (keep all metrics, histories, splits, plots & inference results)
+*.pt
+*.pth
+*.ckpt
+*.log
+runs/**/feature_cache/
+runs/research_feature_cache/
+runs/drift_ablation_logs/
+runs/research_patch_backups/
+runs/ablations/*/predictions/
+
+# Ad-hoc local prediction scratch outputs
+probabilities*.npz
+*.revisions.jsonl
+motion_predictions*.png
+graphs/

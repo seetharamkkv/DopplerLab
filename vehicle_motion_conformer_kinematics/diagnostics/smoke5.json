@@ -1,0 +1,82 @@
+{
+  "python": "3.12.13 (main, Aug  8 2026, 21:04:04) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "executable": "/Users/seetharamkkv/Desktop/Seetharam/CMU/projects/doppler/DopplerLab/vehicle_motion_conformer_kinematics/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.15.0",
+    "nemo_toolkit": "3.0.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "torchaudio": "2.11.1",
+    "lightning": "2.4.0",
+    "transformers": "5.22.2"
+  },
+  "device": "cpu",
+  "stages": {
+    "analytical": {
+      "status": "passed",
+      "checks": [
+        "analytical position, velocity, acceleration",
+        "right-hand acceleration at internal knots",
+        "left-hand acceleration at clip end"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 1.3156515841837972
+    },
+    "loss": {
+      "status": "passed",
+      "checks": [
+        "linear-velocity integration",
+        "axis and scalar units",
+        "one bad frame raises the velocity and interval losses",
+        "finite velocity gradients"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 3.3451970000751317
+    },
+    "dataset": {
+      "status": "passed",
+      "clips": 5,
+      "unique_source_hashes": 5,
+      "split_counts": {
+        "train": 3,
+        "val": 1,
+        "test": 1
+      },
+      "checks": [
+        "all frame labels match analytical schedule",
+        "source groups do not overlap"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 1.2157876670826226
+    },
+    "nemo": {
+      "status": "passed",
+      "loss": 4.113014221191406,
+      "checks": [
+        "real NeMo forward and backward",
+        "causality",
+        "streaming/cache equivalence",
+        "gradients on every trainable parameter",
+        "optimizer step",
+        "checkpoint round trip",
+        "legacy encoder/bin-head transfer"
+      ],
+      "transfer_tensors": 84,
+      "sample": "/Users/seetharamkkv/Desktop/Seetharam/CMU/projects/doppler/DopplerLab/vehicle_motion_conformer_kinematics/data/smoke5/audio_clips/sample_00000",
+      "sample_frames": 431,
+      "sample_backward_loss": 3.0410273158508327,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "WARNING:root:We couldn't create lhotse utilities directory: /Users/seetharamkkv/.lhotse/tools (not enough space/no permissions?)\nWARNING:nv_one_logger.api.config:OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.\nWARNING:nv_one_logger.training_telemetry.api.training_telemetry_provider:No exporters were provided. This means that no telemetry data will be collected.\n",
+      "seconds": 25.177292875014246
+    }
+  },
+  "passed": true
+}

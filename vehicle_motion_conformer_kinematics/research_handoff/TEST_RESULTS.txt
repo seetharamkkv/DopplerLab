@@ -1,0 +1,29 @@
+test_training_resume_exports_pretraining_and_budgeted_tools (test_batch3_pipeline.Batch3PipelineTests.test_training_resume_exports_pretraining_and_budgeted_tools) ... /home/agent/.local/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/agent/.local/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+ok
+test_bounded_queue_and_restart_never_launch_test (test_campaign.CampaignTests.test_bounded_queue_and_restart_never_launch_test) ... ok
+test_training_resume_exports_pretraining_and_budgeted_tools (test_pipeline.PipelineTests.test_training_resume_exports_pretraining_and_budgeted_tools) ... /home/agent/.local/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/agent/.local/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+ok
+test_all_decoder_modes_train_and_anchor (test_research.GeometryTests.test_all_decoder_modes_train_and_anchor) ... ok
+test_basis_reproduces_quadratic_and_derivatives (test_research.GeometryTests.test_basis_reproduces_quadratic_and_derivatives) ... ok
+test_frozen_zero_residual_is_exact_anchored_baseline (test_research.GeometryTests.test_frozen_zero_residual_is_exact_anchored_baseline) ... ok
+test_metrics_weighted_on_nonuniform_grid (test_research.GeometryTests.test_metrics_weighted_on_nonuniform_grid) ... ok
+test_physical_fit_reduces_noise (test_research.GeometryTests.test_physical_fit_reduces_noise) ... ok
+test_prior_oracle_anchor (test_research.GeometryTests.test_prior_oracle_anchor) ... ok
+test_polar_oracle_enforces_radius_and_radial_speed_with_arbitrary_angles (test_structured.StructuredTests.test_polar_oracle_enforces_radius_and_radial_speed_with_arbitrary_angles) ... ok
+test_projection_removes_jitter_and_does_not_copy_first_frame_bias (test_structured.StructuredTests.test_projection_removes_jitter_and_does_not_copy_first_frame_bias) ... ok
+test_radius_error_and_radial_axis_error_are_not_synonyms (test_structured.StructuredTests.test_radius_error_and_radial_axis_error_are_not_synonyms) ... ok
+test_smooth_head_initializes_to_projected_baseline_and_has_gradients (test_structured.StructuredTests.test_smooth_head_initializes_to_projected_baseline_and_has_gradients) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.135s
+
+OK
+
+Installer tests: backup preservation, repeat installation, unexpected-edit refusal, historical run byte preservation: PASS.
+Scope: numerical and tiny encoder stub only; no real NeMo checkpoint/data training in this environment.
